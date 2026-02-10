@@ -2,5 +2,6 @@ asyncio
 httpx
 requests
 beautifulsoup4
-quickjs==1.19.4
+quickjs
 ua-generator
+uvicorn
