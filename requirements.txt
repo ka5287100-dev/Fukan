@@ -1,7 +1,7 @@
-asyncio
+fastapi
+uvicorn
 httpx
 requests
 beautifulsoup4
 quickjs
 ua-generator
-uvicorn
