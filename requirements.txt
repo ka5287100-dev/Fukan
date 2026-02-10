@@ -1,6 +1,6 @@
-asyncio==3.4.3
-httpx==0.27.0
-requests==2.31.0
-beautifulsoup4==4.12.3
-quickjs==1.0.0
-ua-generator==1.2.0
+asyncio
+httpx
+requests
+beautifulsoup4
+quickjs==1.19.4
+ua-generator
